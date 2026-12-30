@@ -208,6 +208,97 @@
       "place": null,
       "verified": "2026-12-30",
       "used_by": null
+    },
+    {
+      "id": 5274439,
+      "topic": "rivers, water",
+      "page": "https://www.pexels.com/photo/aerial-view-of-a-long-river-5274439/",
+      "img": "https://images.pexels.com/photos/5274439/pexels-photo-5274439.jpeg?auto=compress&cs=tinysrgb&w=1280",
+      "title": "Aerial View of a Long River",
+      "author": "Stephan Louis",
+      "licence": "Pexels License",
+      "shows": "A long winding river from the air",
+      "place": null,
+      "verified": "2026-12-30",
+      "used_by": null
+    },
+    {
+      "id": 13543720,
+      "topic": "dams, water",
+      "page": "https://www.pexels.com/photo/concrete-walls-of-dam-13543720/",
+      "img": "https://images.pexels.com/photos/13543720/pexels-photo-13543720.jpeg?auto=compress&cs=tinysrgb&w=1280",
+      "title": "Concrete Walls of Dam",
+      "author": "Vadym Alyekseyenko",
+      "licence": "Pexels License",
+      "shows": "A large concrete dam wall, drone shot",
+      "place": null,
+      "verified": "2026-12-30",
+      "used_by": null
+    },
+    {
+      "id": 36168134,
+      "topic": "rivers, Mpumalanga",
+      "page": "https://www.pexels.com/photo/dramatic-aerial-view-of-blyde-river-canyon-36168134/",
+      "img": "https://images.pexels.com/photos/36168134/pexels-photo-36168134.jpeg?auto=compress&cs=tinysrgb&w=1280",
+      "title": "Dramatic Aerial View of Blyde River Canyon",
+      "author": "Simone Rignanese",
+      "licence": "Pexels License",
+      "shows": "Blyde River Canyon from the air",
+      "place": "Blyde River Canyon, South Africa",
+      "verified": "2026-12-30",
+      "used_by": null
+    },
+    {
+      "id": 12720208,
+      "topic": "rivers, North West",
+      "page": "https://www.pexels.com/photo/view-of-a-river-12720208/",
+      "img": "https://images.pexels.com/photos/12720208/pexels-photo-12720208.jpeg?auto=compress&cs=tinysrgb&w=1280",
+      "title": "View of a River",
+      "author": "Kyle Lusted",
+      "licence": "Pexels License",
+      "shows": "A rocky river canyon",
+      "place": "Rustenburg, North West, South Africa",
+      "verified": "2026-12-30",
+      "used_by": null
+    },
+    {
+      "id": 15286919,
+      "topic": "rivers, Orange River, Northern Cape",
+      "page": "https://www.pexels.com/photo/river-flowing-on-rocks-15286919/",
+      "img": "https://images.pexels.com/photos/15286919/pexels-photo-15286919.jpeg?auto=compress&cs=tinysrgb&w=1280",
+      "title": "River Flowing on Rocks",
+      "author": "Christine Vermeulen",
+      "licence": "Pexels License",
+      "shows": "Rapids at Augrabies Falls on the Orange River",
+      "place": "Augrabies, Northern Cape, South Africa",
+      "verified": "2026-12-30",
+      "used_by": null
+    },
+    {
+      "id": 32632122,
+      "topic": "rivers, Thukela, KwaZulu-Natal",
+      "page": "https://www.pexels.com/photo/breathtaking-tugela-falls-in-drakensberg-mountains-32632122/",
+      "img": "https://images.pexels.com/photos/32632122/pexels-photo-32632122.jpeg?auto=compress&cs=tinysrgb&w=1280",
+      "title": "Breathtaking Tugela Falls in Drakensberg Mountains",
+      "author": "Emma Jane Seymour",
+      "licence": "Pexels License",
+      "shows": "Tugela Falls in the Drakensberg",
+      "place": "KwaZulu-Natal, South Africa",
+      "verified": "2026-12-30",
+      "used_by": null
+    },
+    {
+      "id": 31881389,
+      "topic": "rivers, Drakensberg",
+      "page": "https://www.pexels.com/photo/scenic-river-in-the-drakensberg-mountains-31881389/",
+      "img": "https://images.pexels.com/photos/31881389/pexels-photo-31881389.jpeg?auto=compress&cs=tinysrgb&w=1280",
+      "title": "Scenic River in the Drakensberg Mountains",
+      "author": "Stefan Venter",
+      "licence": "Pexels License",
+      "shows": "A river in the Drakensberg",
+      "place": "South Africa",
+      "verified": "2026-12-30",
+      "used_by": null
     }
   ]
 }

@@ -112,6 +112,11 @@ def process(path):
             "publisher": publisher,
             "inLanguage": "en-ZA",
         }
+        by = strip_tags(byline.group(1)) if byline else ""
+        if by.startswith("By "):
+            # A named author ("By Name, role") rather than a desk byline.
+            data["author"] = {"@type": "Person", "name": by[3:].split(",")[0].strip(),
+                              "url": SITE + "/about.html"}
         if img:
             data["image"] = [html.unescape(img.group(1))]
         if date:

@@ -1,5 +1,5 @@
 {
-  "_about": "Photos already checked on their own Pexels pages (title, photographer, licence, no identifiable faces). A daily run may use any entry whose used_by is null WITHOUT spending a web call on it. When used: set used_by to the post filename, and add the page URL to data/images-used.json. Captions must say 'General image.' (or 'File image.' if the place matches). Add spare verified photos here whenever a run has calls left over.",
+  "_about": "Photos already checked on their own pages (title, photographer, licence, no identifiable faces). A daily run may use any entry whose used_by is null WITHOUT spending a web call on it. When used: set used_by to the post filename, and add the page URL to data/images-used.json. Captions describe only what the photo shows (for example 'A tractor ploughing.'); name a place only when the photo really shows it, and never add 'General image' or 'not in ...' notes. Prefer entries with a South African place for South African stories. Add spare verified photos here whenever a run has calls left over.",
   "photos": [
     {
       "id": 6244737,
